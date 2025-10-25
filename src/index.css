@@ -1,0 +1,110 @@
+#root {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  /* background-color: #90aadf; */
+}
+/* 
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+} */
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* tombol custom biar mirip Tailwind */
+.btn {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  cursor: pointer;
+}
+
+.btn-warning {
+  background-color: #f1d563; /* yellow-400 */
+  color: #1f2937; /* gray-800 */
+}
+
+.btn-danger {
+  background-color: #f58686; /* red-500 */
+  color: #ffffff;
+}
+
+.btn-warning:hover {
+  background-color: #eab308; /* yellow-500 */
+}
+
+.btn-danger:hover {
+  background-color: #dc2626; /* red-600 */
+}
+/* 
+/* Card container */
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15); /* soft blue shadow */
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.25);
+}
+
+/* Header dalam card */
+.card-header {
+  border-bottom: 2px solid #bfdbfe; /* blue-200 */
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.card-header h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f3668; /* blue-600 */
+  margin: 0;
+}
+
+/* Body isi card */
+.card-body {
+  color: #7da8ec; /* gray-700 */
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Footer opsional */
+.card-footer {
+  border-top: 1px solid #e5e7eb; /* gray-200 */
+  margin-top: 15px;
+  padding-top: 10px;
+  text-align: right;
+  font-size: 0.85rem;
+  color: #6177a3; /* gray-500 */
+} 
